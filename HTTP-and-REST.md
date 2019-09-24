@@ -19,11 +19,11 @@
 - HTTP is a versioned protocol. Current version is 1.1
 - Breakdown of a URL
   - `https://www.domain.com:1234/path/to/a/resource?a=b&x=y`
-  - "https" - protocol
-  - "www.domain.com" - host
-  - "1234" - port
-  - "path/to/a/resource" - resource path
-  - "a=b&x=y" - query 
+  - `https` - protocol
+  - `www.domain.com` - host
+  - `1234` - port
+  - `path/to/a/resource` - resource path
+  - `a=b&x=y` - query 
 - HTTP Verbs (the big 4):
   - GET
   - POST
