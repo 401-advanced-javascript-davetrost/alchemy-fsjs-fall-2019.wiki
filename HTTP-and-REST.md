@@ -18,7 +18,7 @@
 - Communication between a host and a client occurs via a request/response pair. The client initiates the request. The server gives an HTTP response.
 - HTTP is a versioned protocol. Current version is 1.1
 - Breakdown of a URL
-  - https://www.domain.com:1234/path/to/a/resource?a=b&x=y
+  - `https://www.domain.com:1234/path/to/a/resource?a=b&x=y`
   - "https" - protocol
   - "www.domain.com" - host
   - "1234" - port
