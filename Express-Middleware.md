@@ -1,0 +1,2 @@
+Unbelievably, we've been using express middleware all along, with the app.uses() call, we just didn't know what it meant. Now, armed with a better understanding of chaining events and asynchronous functionality, this is very clear. The diagram shown in the video by JsWiz is a great visual: 
+![middleware in action](https://image.slidesharecdn.com/introtonode-140914093424-phpapp01/95/intro-to-nodejs-14-638.jpg?cb=1410687757)
